@@ -1,0 +1,11 @@
+C:\Git\TesteUnimed\Reembolso.Domain\bin\Debug\net9.0\Reembolso.Domain.deps.json
+C:\Git\TesteUnimed\Reembolso.Domain\bin\Debug\net9.0\Reembolso.Domain.dll
+C:\Git\TesteUnimed\Reembolso.Domain\bin\Debug\net9.0\Reembolso.Domain.pdb
+C:\Git\TesteUnimed\Reembolso.Domain\obj\Debug\net9.0\Reembolso.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Git\TesteUnimed\Reembolso.Domain\obj\Debug\net9.0\Reembolso.Domain.AssemblyInfoInputs.cache
+C:\Git\TesteUnimed\Reembolso.Domain\obj\Debug\net9.0\Reembolso.Domain.AssemblyInfo.cs
+C:\Git\TesteUnimed\Reembolso.Domain\obj\Debug\net9.0\Reembolso.Domain.csproj.CoreCompileInputs.cache
+C:\Git\TesteUnimed\Reembolso.Domain\obj\Debug\net9.0\Reembolso.Domain.dll
+C:\Git\TesteUnimed\Reembolso.Domain\obj\Debug\net9.0\refint\Reembolso.Domain.dll
+C:\Git\TesteUnimed\Reembolso.Domain\obj\Debug\net9.0\Reembolso.Domain.pdb
+C:\Git\TesteUnimed\Reembolso.Domain\obj\Debug\net9.0\ref\Reembolso.Domain.dll

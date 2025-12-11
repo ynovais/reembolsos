@@ -1,0 +1,15 @@
+C:\Git\TesteUnimed\Reembolso.Application\bin\Debug\net9.0\Reembolso.Application.deps.json
+C:\Git\TesteUnimed\Reembolso.Application\bin\Debug\net9.0\Reembolso.Application.dll
+C:\Git\TesteUnimed\Reembolso.Application\bin\Debug\net9.0\Reembolso.Application.pdb
+C:\Git\TesteUnimed\Reembolso.Application\bin\Debug\net9.0\Reembolso.Domain.dll
+C:\Git\TesteUnimed\Reembolso.Application\bin\Debug\net9.0\Reembolso.Domain.pdb
+C:\Git\TesteUnimed\Reembolso.Application\obj\Debug\net9.0\Reembolso.Application.csproj.AssemblyReference.cache
+C:\Git\TesteUnimed\Reembolso.Application\obj\Debug\net9.0\Reembolso.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Git\TesteUnimed\Reembolso.Application\obj\Debug\net9.0\Reembolso.Application.AssemblyInfoInputs.cache
+C:\Git\TesteUnimed\Reembolso.Application\obj\Debug\net9.0\Reembolso.Application.AssemblyInfo.cs
+C:\Git\TesteUnimed\Reembolso.Application\obj\Debug\net9.0\Reembolso.Application.csproj.CoreCompileInputs.cache
+C:\Git\TesteUnimed\Reembolso.Application\obj\Debug\net9.0\Reembols.64E45928.Up2Date
+C:\Git\TesteUnimed\Reembolso.Application\obj\Debug\net9.0\Reembolso.Application.dll
+C:\Git\TesteUnimed\Reembolso.Application\obj\Debug\net9.0\refint\Reembolso.Application.dll
+C:\Git\TesteUnimed\Reembolso.Application\obj\Debug\net9.0\Reembolso.Application.pdb
+C:\Git\TesteUnimed\Reembolso.Application\obj\Debug\net9.0\ref\Reembolso.Application.dll
